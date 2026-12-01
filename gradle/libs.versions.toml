@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.3.21"
+kotlin = "2.4.21"
 # Published SKaiNET core these vendor plugins compile against (Maven Central).
 skainet = "0.34.0"
 vanniktech = "0.37.0"
